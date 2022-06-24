@@ -20,16 +20,26 @@
 
 测试结果截图:
 1.数据库结构
+
 ![image](https://user-images.githubusercontent.com/32292341/175451126-692cd90c-114b-4758-97a4-4505dce08553.png)
+
 2.测试了四笔数据 
 通过Postman调用下订单接口，就会在Order数据库中，Publish表中产生消息，对应的Stock数据库中就会在Receiver产生一笔数据。当在失败的时候，CAP框架也会自动重试。
 2.1 发布的消息表
+
 ![image](https://user-images.githubusercontent.com/32292341/175451453-702d9d39-aa35-40cb-a778-2c5fc87ae3fd.png)
+
 2.2 接收的消息表
+
 ![image](https://user-images.githubusercontent.com/32292341/175451512-c4cd02a5-b735-454d-ada1-51a6cb5a4609.png)
+
 2.3测试中都是用的自动产生数据，也可以使用外部传参
+
 ![image](https://user-images.githubusercontent.com/32292341/175451569-5d84800b-378e-4f03-83b3-282b7bdea080.png)
+
 2.4 通过CAP框架能够保证数据的最终一致性
 
+2.5 根据实际业务修改的配置
 
+![image](https://user-images.githubusercontent.com/32292341/175451854-1be3c265-7ba0-4012-9605-89d3bfc70789.png)
 
